@@ -1,13 +1,10 @@
 LAb 1 assignment for the course Web Technologies 
 
 Submitted by :
-
 Vedhesh A
-
-24BCE7565
+[24BCE7565]
 
 Submitted to:
-
 Mr. Kailash Chandra Mishra
 
 
